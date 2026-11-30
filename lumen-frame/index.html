@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy policy for LumenFrame, a Windows desktop photo frame app.">
+  <title>LumenFrame — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --text: #1b1f24;
+      --muted: #5b6470;
+      --faint: #7b8491;
+      --line: #e2e6ea;
+      --accent: #2f6feb;
+      --accent-soft: #eaf1ff;
+      --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px rgba(16, 24, 40, .06);
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1116;
+        --panel: #151a21;
+        --text: #e7ebf0;
+        --muted: #a6b0bd;
+        --faint: #7f8a98;
+        --line: #262d37;
+        --accent: #7ab8ff;
+        --accent-soft: #17263b;
+        --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .25);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+        Arial, "Noto Sans", "Microsoft YaHei", "PingFang SC", sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .wrap {
+      width: min(880px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 44px 0 72px;
+    }
+
+    .top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 30px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px var(--accent-soft);
+    }
+
+    .lang {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 4px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--panel);
+    }
+
+    .lang button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font: inherit;
+      font-size: 13px;
+      line-height: 1.4;
+      cursor: pointer;
+    }
+
+    .lang button:hover { color: var(--text); }
+    .lang button[aria-pressed="true"] {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.16;
+      letter-spacing: -.025em;
+      font-weight: 720;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .lede {
+      margin: 26px 0 30px;
+      max-width: 72ch;
+      color: var(--muted);
+      font-size: 16.5px;
+    }
+
+    .card {
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      background: var(--panel);
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      padding: 0;
+      border: 0;
+      font-size: 15px;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .card ul { margin: 0; padding-left: 22px; }
+    .card li + li { margin-top: 6px; }
+
+    section[data-lang] { display: block; }
+
+    h2 {
+      margin: 44px 0 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+      font-size: 23px;
+      line-height: 1.3;
+      letter-spacing: -.015em;
+      font-weight: 680;
+    }
+
+    h3 {
+      margin: 26px 0 8px;
+      font-size: 17px;
+      line-height: 1.45;
+      font-weight: 650;
+    }
+
+    p { margin: 0 0 14px; }
+    ul, ol { margin: 0 0 16px; padding-left: 24px; }
+    li + li { margin-top: 7px; }
+
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+
+    .muted { color: var(--muted); }
+    .small { font-size: 13.5px; }
+
+    .note {
+      margin: 18px 0;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--panel);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 10px 14px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--panel);
+      font-weight: 600;
+      word-break: break-all;
+    }
+
+    footer {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--faint);
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      justify-content: space-between;
+    }
+
+    footer a { color: var(--faint); }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    @media (max-width: 640px) {
+      .wrap { width: min(100% - 28px, 880px); padding-top: 26px; }
+      .top { flex-direction: column; gap: 16px; }
+      h1 { font-size: 30px; }
+      h2 { font-size: 20px; margin-top: 36px; }
+      .card { padding: 18px; }
+    }
+
+    @media print {
+      :root { --bg: #fff; --panel: #fff; --text: #000; --muted: #333; --line: #bbb; }
+      body { background: #fff; }
+      .lang { display: none; }
+      .wrap { width: 100%; padding: 0; }
+      a { color: #000; }
+      .card, .note, .contact { box-shadow: none; }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="wrap">
+    <header class="top">
+      <div class="brand"><span class="brand-dot" aria-hidden="true"></span>LumenFrame</div>
+      <nav class="lang" aria-label="Language">
+        <button type="button" data-set-lang="en" aria-pressed="true">English</button>
+        <button type="button" data-set-lang="zh" aria-pressed="false">简体中文</button>
+        <button type="button" data-set-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+      </nav>
+    </header>
+
+    <!-- ============================= English (default) ============================= -->
+    <section data-lang="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: <time datetime="2026-11-30">November 30, 2026</time></p>
+      <p class="lede">
+        LumenFrame is a full-screen photo slideshow app for Windows, published by GengXing.
+        This policy explains what information the app accesses, how it is used, and the
+        choices you have. It applies to the LumenFrame desktop application and this page.
+      </p>
+
+      <div class="card" aria-label="Summary">
+        <h2>At a glance</h2>
+        <ul>
+          <li>Your photos stay on your device. We do not upload them.</li>
+          <li>No account, no ads, no analytics, no tracking, and no selling of data.</li>
+          <li>Optional weather sends the city or coordinates you choose to Open-Meteo.</li>
+          <li>Purchases and licenses are handled by the Microsoft Store.</li>
+        </ul>
+      </div>
+
+      <h2>1. Information the app accesses</h2>
+
+      <h3>Photos and folders</h3>
+      <p>
+        You choose the folders LumenFrame scans. The app reads image files from those folders
+        only to display them. Photos are decoded and shown on your device. They are not copied
+        to us, uploaded, or shared with third parties.
+      </p>
+
+      <h3>App settings and cache</h3>
+      <p>
+        LumenFrame stores settings and cache data on your device, for example your photo
+        folders, slideshow interval, transition settings, language, weather city, hotkeys,
+        scan manifest, and face-aware crop cache. On Windows this data is kept under
+        <code>%LOCALAPPDATA%\EverFrame</code> (or the equivalent package storage location).
+        It stays on your device and is not sent to us.
+      </p>
+
+      <h3>Weather (optional)</h3>
+      <p>
+        Weather is optional and can be turned off in Settings. When it is enabled, the app
+        sends the city name you search for to Open-Meteo's geocoding service, and sends the
+        selected coordinates to Open-Meteo's forecast and air-quality services to retrieve
+        weather information. Open-Meteo also receives standard request information such as
+        your IP address. We do not operate a proxy for these requests and do not store them.
+      </p>
+
+      <h3>Audio visualization (optional)</h3>
+      <p>
+        If you enable the audio visualizer, LumenFrame reads audio from the source you select
+        (system playback or microphone) to draw visual effects. Audio is processed locally.
+        The app does not record, store, or transmit audio.
+      </p>
+
+      <h3>Microsoft Store license and purchases</h3>
+      <p>
+        LumenFrame uses Microsoft Store APIs to determine whether it is running as a trial or
+        a purchased copy, and when a trial expires. Microsoft processes purchases, payments,
+        refunds, and licenses. We receive only the license status needed to run the app
+        (for example trial, purchased, or expired). We do not receive your payment details.
+      </p>
+
+      <h3>This website</h3>
+      <p>
+        This policy page is hosted on GitHub Pages. When you visit it, GitHub may process
+        standard web server logs such as your IP address, user agent, and the page requested.
+        We do not add cookies, analytics, or advertising scripts to this page.
+      </p>
+
+      <h2>2. What we do not collect</h2>
+      <p>We do not collect or receive:</p>
+      <ul>
+        <li>the content of your photos;</li>
+        <li>your name, email address, or an account profile, unless you contact us;</li>
+        <li>your contacts, calendar, or files outside the folders you choose;</li>
+        <li>advertising identifiers, behavioral profiles, or usage analytics;</li>
+        <li>payment card or bank details.</li>
+      </ul>
+      <p class="muted small">
+        If you email us, we receive the address and information you include in your message.
+      </p>
+
+      <h2>3. How information is used</h2>
+      <p>The information described above is used only to:</p>
+      <ul>
+        <li>display your photos and remember your settings;</li>
+        <li>show optional weather and air-quality information;</li>
+        <li>render optional audio visual effects;</li>
+        <li>determine whether the app is running as a trial or a purchased copy;</li>
+        <li>respond to support or privacy questions you send us.</li>
+      </ul>
+      <p>
+        We do not use your information for profiling, marketing, advertising, or automated
+        decision-making, and we do not sell it.
+      </p>
+
+      <h2>4. Sharing and third parties</h2>
+      <p>We do not sell or rent personal information. The app and this page rely on:</p>
+      <ul>
+        <li>
+          <strong>Open-Meteo</strong> for optional weather, air quality, and city search.
+          See <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">open-meteo.com</a>.
+        </li>
+        <li>
+          <strong>Microsoft</strong> for Store purchases, licenses, and related services.
+          See the
+          <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft Privacy Statement</a>.
+        </li>
+        <li>
+          <strong>GitHub</strong> for hosting this page. See the
+          <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a>.
+        </li>
+      </ul>
+      <p>
+        We may disclose information if required by applicable law, but we do not hold
+        server-side copies of your photos or app settings.
+      </p>
+
+      <h2>5. Retention and deletion</h2>
+      <p>
+        Settings and cache data remain on your device until you delete them. You can remove
+        the <code>%LOCALAPPDATA%\EverFrame</code> folder, or uninstall the app and remove any
+        remaining data manually. We do not keep server-side copies of this data.
+      </p>
+      <p>
+        If you contact us by email, we keep the correspondence only as long as needed to
+        respond and meet legal obligations.
+      </p>
+
+      <h2>6. Your choices</h2>
+      <ul>
+        <li>Turn weather or audio visualization off at any time in Settings.</li>
+        <li>Choose which folders the app can scan, and remove folders you no longer want.</li>
+        <li>Delete local settings and cache data, or uninstall the app.</li>
+        <li>Contact us with a privacy question or request.</li>
+      </ul>
+
+      <h2>7. Children's privacy</h2>
+      <p>
+        LumenFrame is not directed to children under 13. We do not knowingly collect personal
+        information from children. If you believe a child has provided us with personal
+        information, please contact us so we can address it.
+      </p>
+
+      <h2>8. Changes to this policy</h2>
+      <p>
+        We may update this policy when the app changes. The "Last updated" date at the top of
+        this page will change, and material changes will be reflected here. Continued use of
+        the app after an update means you accept the revised policy.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        For privacy questions or requests, contact the developer:
+      </p>
+      <p>
+        <!-- TODO: replace with your real contact email before publishing. -->
+        <a class="contact" href="mailto:your-email@example.com">your-email@example.com</a>
+      </p>
+
+      <footer>
+        <span>LumenFrame · Privacy Policy</span>
+        <span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></span>
+      </footer>
+    </section>
+
+    <!-- ============================= 简体中文 ============================= -->
+    <section data-lang="zh" lang="zh-CN" hidden>
+      <h1>隐私政策</h1>
+      <p class="meta">最后更新：<time datetime="2026-11-30">2026年11月30日</time></p>
+      <p class="lede">
+        LumenFrame 是一款 Windows 全屏照片轮播应用，由 GengXing 发布。本政策说明应用会访问哪些信息、
+        这些信息如何被使用，以及你可以做哪些选择。本政策适用于 LumenFrame 桌面应用和本页面。
+      </p>
+
+      <div class="card" aria-label="摘要">
+        <h2>摘要</h2>
+        <ul>
+          <li>照片始终留在你的设备上，我们不会上传。</li>
+          <li>没有账号、没有广告、没有统计分析、没有追踪，也不出售数据。</li>
+          <li>可选的天气功能会把你选择的城市或坐标发送给 Open-Meteo。</li>
+          <li>购买和许可证由 Microsoft Store 处理。</li>
+        </ul>
+      </div>
+
+      <h2>1. 应用会访问的信息</h2>
+
+      <h3>照片和目录</h3>
+      <p>
+        你选择 LumenFrame 要扫描的目录。应用只读取这些目录中的图片用于显示；照片在你的设备上解码和展示，
+        不会复制给我们、上传或与第三方共享。
+      </p>
+
+      <h3>应用设置和缓存</h3>
+      <p>
+        LumenFrame 会在你的设备上保存设置和缓存，例如照片目录、轮播间隔、转场设置、语言、天气城市、
+        热键、扫描清单和人脸感知裁剪缓存。Windows 上这些数据位于
+        <code>%LOCALAPPDATA%\EverFrame</code>（或对应的包存储位置）。它们只留在你的设备上，不会发送给我们。
+      </p>
+
+      <h3>天气（可选）</h3>
+      <p>
+        天气功能是可选的，可以在设置里关闭。开启后，应用会把你搜索的城市名发送给 Open-Meteo 的地理编码服务，
+        并把选定的坐标发送给 Open-Meteo 的天气和空气质量服务以获取信息。Open-Meteo 还会收到 IP 地址等
+        标准请求信息。我们不为这些请求提供代理，也不存储这些请求。
+      </p>
+
+      <h3>音频可视化（可选）</h3>
+      <p>
+        如果你开启音频可视化，LumenFrame 会读取你选择的音频源（系统回环或麦克风）来绘制视觉效果。
+        音频只在本地处理；应用不会录音、存储或传输音频。
+      </p>
+
+      <h3>Microsoft Store 许可证和购买</h3>
+      <p>
+        LumenFrame 使用 Microsoft Store API 判断当前是试用版还是已购买版本，以及试用何时到期。
+        购买、付款、退款和许可证由 Microsoft 处理。我们只收到运行应用所需的许可证状态
+        （例如试用中、已购买或已到期），不会收到你的付款信息。
+      </p>
+
+      <h3>本网页</h3>
+      <p>
+        本政策页面托管在 GitHub Pages 上。你访问时，GitHub 可能会处理标准的 Web 服务器日志，
+        例如 IP 地址、浏览器标识和请求的页面。本页面没有添加 Cookie、统计分析或广告脚本。
+      </p>
+
+      <h2>2. 我们不会收集的信息</h2>
+      <p>我们不会收集或接收：</p>
+      <ul>
+        <li>照片内容；</li>
+        <li>你的姓名、邮箱或账号资料（除非你主动联系我们）；</li>
+        <li>联系人、日历，或你所选目录之外的文件；</li>
+        <li>广告标识符、行为画像或使用统计；</li>
+        <li>支付卡或银行信息。</li>
+      </ul>
+      <p class="muted small">
+        如果你给我们发邮件，我们会收到你邮件中的地址和信息。
+      </p>
+
+      <h2>3. 信息如何使用</h2>
+      <p>上述信息只用于：</p>
+      <ul>
+        <li>显示照片并记住你的设置；</li>
+        <li>显示可选的天气和空气质量信息；</li>
+        <li>绘制可选的音频视觉效果；</li>
+        <li>判断应用当前是试用版还是已购买版本；</li>
+        <li>回复你发来的支持或隐私问题。</li>
+      </ul>
+      <p>
+        我们不会将你的信息用于画像、营销、广告或自动化决策，也不会出售这些信息。
+      </p>
+
+      <h2>4. 共享和第三方</h2>
+      <p>我们不会出售或出租个人信息。应用和本页面依赖：</p>
+      <ul>
+        <li>
+          <strong>Open-Meteo</strong>：可选的天气、空气质量和城市搜索。参见
+          <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">open-meteo.com</a>。
+        </li>
+        <li>
+          <strong>Microsoft</strong>：商店购买、许可证及相关服务。参见
+          <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft 隐私声明</a>。
+        </li>
+        <li>
+          <strong>GitHub</strong>：托管本页面。参见
+          <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub 隐私声明</a>。
+        </li>
+      </ul>
+      <p>
+        如适用法律要求，我们可能披露信息；但我们不持有你照片或应用设置的服务端副本。
+      </p>
+
+      <h2>5. 保留和删除</h2>
+      <p>
+        设置和缓存数据会留在你的设备上，直到你删除它们。你可以删除
+        <code>%LOCALAPPDATA%\EverFrame</code> 目录，或卸载应用后手动清理残留数据。
+        我们不保留这些数据的服务端副本。
+      </p>
+      <p>
+        如果你通过邮件联系我们，我们只会在回复和处理法律义务所需的期间保留通信记录。
+      </p>
+
+      <h2>6. 你的选择</h2>
+      <ul>
+        <li>随时在设置里关闭天气或音频可视化。</li>
+        <li>选择应用可以扫描的目录，并移除不再需要的目录。</li>
+        <li>删除本地设置和缓存，或卸载应用。</li>
+        <li>就隐私问题联系我们或提出请求。</li>
+      </ul>
+
+      <h2>7. 儿童隐私</h2>
+      <p>
+        LumenFrame 不面向 13 岁以下儿童。我们不会在知情的情况下收集儿童的个人信息。
+        如果你认为儿童向我们提供了个人信息，请联系我们处理。
+      </p>
+
+      <h2>8. 政策变更</h2>
+      <p>
+        应用发生变化时，我们可能更新本政策。页面顶部的“最后更新”日期会变化，重大变更会反映在本页面上。
+        更新后继续使用应用，即表示你接受修订后的政策。
+      </p>
+
+      <h2>9. 联系方式</h2>
+      <p>如有隐私问题或请求，请联系开发者：</p>
+      <p>
+        <!-- TODO: 发布前替换成你的真实联系邮箱。 -->
+        <a class="contact" href="mailto:your-email@example.com">your-email@example.com</a>
+      </p>
+
+      <footer>
+        <span>LumenFrame · 隐私政策</span>
+        <span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">回到顶部</a></span>
+      </footer>
+    </section>
+
+    <!-- ============================= 繁體中文 ============================= -->
+    <section data-lang="zh-Hant" lang="zh-Hant" hidden>
+      <h1>隱私政策</h1>
+      <p class="meta">最後更新：<time datetime="2026-11-30">2026年11月30日</time></p>
+      <p class="lede">
+        LumenFrame 是一款 Windows 全螢幕照片輪播應用程式，由 GengXing 發佈。本政策說明應用程式會存取哪些資訊、
+        這些資訊如何被使用，以及你可以做哪些選擇。本政策適用於 LumenFrame 桌面應用程式和本頁面。
+      </p>
+
+      <div class="card" aria-label="摘要">
+        <h2>摘要</h2>
+        <ul>
+          <li>照片始終留在你的裝置上，我們不會上傳。</li>
+          <li>沒有帳號、沒有廣告、沒有統計分析、沒有追蹤，也不出售資料。</li>
+          <li>可選的天氣功能會把你選擇的城市或座標傳送給 Open-Meteo。</li>
+          <li>購買和授權由 Microsoft Store 處理。</li>
+        </ul>
+      </div>
+
+      <h2>1. 應用程式會存取的資訊</h2>
+
+      <h3>照片和目錄</h3>
+      <p>
+        你選擇 LumenFrame 要掃描的目錄。應用程式只讀取這些目錄中的圖片用於顯示；照片在你的裝置上解碼和展示，
+        不會複製給我們、上傳或與第三方分享。
+      </p>
+
+      <h3>應用程式設定和快取</h3>
+      <p>
+        LumenFrame 會在你的裝置上儲存設定和快取，例如照片目錄、輪播間隔、轉場設定、語言、天氣城市、
+        快速鍵、掃描清單和人臉感知裁切快取。Windows 上這些資料位於
+        <code>%LOCALAPPDATA%\EverFrame</code>（或對應的套件儲存位置）。它們只留在你的裝置上，不會傳送給我們。
+      </p>
+
+      <h3>天氣（可選）</h3>
+      <p>
+        天氣功能是可選的，可以在設定裡關閉。開啟後，應用程式會把你搜尋的城市名稱傳送給 Open-Meteo 的地理編碼服務，
+        並把選定的座標傳送給 Open-Meteo 的天氣和空氣品質服務以取得資訊。Open-Meteo 還會收到 IP 位址等
+        標準請求資訊。我們不為這些請求提供代理，也不儲存這些請求。
+      </p>
+
+      <h3>音訊視覺化（可選）</h3>
+      <p>
+        如果你開啟音訊視覺化，LumenFrame 會讀取你選擇的音訊來源（系統回環或麥克風）來繪製視覺效果。
+        音訊只在本地處理；應用程式不會錄音、儲存或傳輸音訊。
+      </p>
+
+      <h3>Microsoft Store 授權和購買</h3>
+      <p>
+        LumenFrame 使用 Microsoft Store API 判斷目前是試用版還是已購買版本，以及試用何時到期。
+        購買、付款、退款和授權由 Microsoft 處理。我們只收到執行應用程式所需的授權狀態
+        （例如試用中、已購買或已到期），不會收到你的付款資訊。
+      </p>
+
+      <h3>本網頁</h3>
+      <p>
+        本政策頁面託管在 GitHub Pages 上。你造訪時，GitHub 可能會處理標準的 Web 伺服器日誌，
+        例如 IP 位址、瀏覽器識別和請求的頁面。本頁面沒有加入 Cookie、統計分析或廣告腳本。
+      </p>
+
+      <h2>2. 我們不會收集的資訊</h2>
+      <p>我們不會收集或接收：</p>
+      <ul>
+        <li>照片內容；</li>
+        <li>你的姓名、電子郵件或帳號資料（除非你主動聯絡我們）；</li>
+        <li>聯絡人、行事曆，或你所選目錄之外的檔案；</li>
+        <li>廣告識別碼、行為畫像或使用統計；</li>
+        <li>支付卡或銀行資訊。</li>
+      </ul>
+      <p class="muted small">
+        如果你寄電子郵件給我們，我們會收到你郵件中的地址和資訊。
+      </p>
+
+      <h2>3. 資訊如何使用</h2>
+      <p>上述資訊只用於：</p>
+      <ul>
+        <li>顯示照片並記住你的設定；</li>
+        <li>顯示可選的天氣和空氣品質資訊；</li>
+        <li>繪製可選的音訊視覺效果；</li>
+        <li>判斷應用程式目前是試用版還是已購買版本；</li>
+        <li>回覆你寄來的支援或隱私問題。</li>
+      </ul>
+      <p>
+        我們不會將你的資訊用於畫像、行銷、廣告或自動化決策，也不會出售這些資訊。
+      </p>
+
+      <h2>4. 分享和第三方</h2>
+      <p>我們不會出售或出租個人資訊。應用程式和本頁面依賴：</p>
+      <ul>
+        <li>
+          <strong>Open-Meteo</strong>：可選的天氣、空氣品質和城市搜尋。參見
+          <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">open-meteo.com</a>。
+        </li>
+        <li>
+          <strong>Microsoft</strong>：商店購買、授權及相關服務。參見
+          <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft 隱私聲明</a>。
+        </li>
+        <li>
+          <strong>GitHub</strong>：託管本頁面。參見
+          <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub 隱私聲明</a>。
+        </li>
+      </ul>
+      <p>
+        如適用法律要求，我們可能揭露資訊；但我們不持有你照片或應用程式設定的伺服器端副本。
+      </p>
+
+      <h2>5. 保留和刪除</h2>
+      <p>
+        設定和快取資料會留在你的裝置上，直到你刪除它們。你可以刪除
+        <code>%LOCALAPPDATA%\EverFrame</code> 目錄，或解除安裝應用程式後手動清理殘留資料。
+        我們不保留這些資料的伺服器端副本。
+      </p>
+      <p>
+        如果你透過電子郵件聯絡我們，我們只會在回覆和處理法律義務所需的期間保留通信記錄。
+      </p>
+
+      <h2>6. 你的選擇</h2>
+      <ul>
+        <li>隨時在設定裡關閉天氣或音訊視覺化。</li>
+        <li>選擇應用程式可以掃描的目錄，並移除不再需要的目錄。</li>
+        <li>刪除本機設定和快取，或解除安裝應用程式。</li>
+        <li>就隱私問題聯絡我們或提出請求。</li>
+      </ul>
+
+      <h2>7. 兒童隱私</h2>
+      <p>
+        LumenFrame 不面向 13 歲以下兒童。我們不會在知情的情況下收集兒童的個人資訊。
+        如果你認為兒童向我們提供了個人資訊，請聯絡我們處理。
+      </p>
+
+      <h2>8. 政策變更</h2>
+      <p>
+        應用程式發生變化時，我們可能更新本政策。頁面頂部的「最後更新」日期會變化，重大變更會反映在本頁面上。
+        更新後繼續使用應用程式，即表示你接受修訂後的政策。
+      </p>
+
+      <h2>9. 聯絡方式</h2>
+      <p>如有隱私問題或請求，請聯絡開發者：</p>
+      <p>
+        <!-- TODO: 發佈前替換成你的真實聯絡信箱。 -->
+        <a class="contact" href="mailto:your-email@example.com">your-email@example.com</a>
+      </p>
+
+      <footer>
+        <span>LumenFrame · 隱私政策</span>
+        <span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">回到頂部</a></span>
+      </footer>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      var allowed = ["en", "zh", "zh-Hant"];
+      var langTags = { en: "en", zh: "zh-CN", "zh-Hant": "zh-Hant" };
+      var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-set-lang]"));
+      var blocks = Array.prototype.slice.call(document.querySelectorAll("[data-lang]"));
+      var titles = {
+        en: "LumenFrame — Privacy Policy",
+        zh: "LumenFrame — 隐私政策",
+        "zh-Hant": "LumenFrame — 隱私政策"
+      };
+
+      function setLang(lang) {
+        if (allowed.indexOf(lang) === -1) lang = "en";
+
+        blocks.forEach(function (block) {
+          block.hidden = block.getAttribute("data-lang") !== lang;
+        });
+
+        document.documentElement.lang = langTags[lang] || "en";
+        document.title = titles[lang] || titles.en;
+
+        buttons.forEach(function (button) {
+          var on = button.getAttribute("data-set-lang") === lang;
+          button.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+
+        try {
+          var url = new URL(window.location.href);
+          if (lang === "en") {
+            url.searchParams.delete("lang");
+          } else {
+            url.searchParams.set("lang", lang);
+          }
+          window.history.replaceState(null, "", url);
+        } catch (error) {
+          // 老浏览器没有 URL/History API 也不影响语言切换。
+        }
+      }
+
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          setLang(button.getAttribute("data-set-lang"));
+        });
+      });
+
+      var initial = "en";
+      try {
+        initial = new URLSearchParams(window.location.search).get("lang") || "en";
+      } catch (error) {
+        initial = "en";
+      }
+      setLang(initial);
+    })();
+  </script>
+</body>
+</html>
